@@ -1,0 +1,11 @@
+# Eclipse
+.classpath
+.project
+.settings/
+# Maven / build
+target/
+# Tomcat / desplegable
+*.war
+*.ear
+# Logs
+*.log
